@@ -1,5 +1,5 @@
 # Sadržaj
-Uvod
+[Uvod](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#uvod)
 Stablo vještina
 Proizvodi
 >
