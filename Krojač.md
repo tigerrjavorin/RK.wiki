@@ -21,4 +21,4 @@ Da biste radili u radionici, morate:
 Lik koristi bonus za vrijeme proizvodnje ako ima:
 * vještinu "Vilinski prsti" (smanjenje broja Akcijskih bodova za sve tkalačke proizvode).
 * bodove inteligencije (0 do 20% smanjenja radnog vremena).
-* vrlinu sklonosti "davanja sebe" (smanjenje s 0, 1,5% i 9,5% radnog vremena).
+* vrlinu sklonosti "davanja sebe" (smanjenje od 0[inactive bonus], 1,5%[minor bonus active] i 9,5%[major bonus active] radnog vremena).
