@@ -11,7 +11,7 @@ Proizvodi
 >
 
 ## Uvod
-Krojačka radionica jedan je od dostupnih izbora kada lik dosegne razinu 25.
+Krojačka radionica jedan je od dostupnih izbora kada lik dosegne level 25.
 
 Da biste radili u radionici, morate:
 * staviti sirovine potrebne za proizvodnju u kućni inventar
