@@ -13,7 +13,7 @@ Proizvodi
 ## Uvod
 Krojačka radionica jedan je od dostupnih izbora kada lik dosegne level 25.
 
-Da biste radili u radionici, morate:
+Da bi se radilo u radionici, treba:
 * staviti sirovine potrebne za proizvodnju u kućni inventar
 * biti nezaposlen
 * odabrati proizvodnju jednog od proizvoda u trajanju od 1 do 22 sata ili 5 do 100 akcijskih bodova
