@@ -10,4 +10,15 @@ Proizvodi
 >
 >
 
-HHHHHHHHHHH
+## Uvod
+Krojačka radionica jedan je od dostupnih izbora kada lik dosegne razinu 25.
+
+Da biste radili u radionici, morate:
+* staviti sirovine potrebne za proizvodnju u kućni inventar
+* biti nezaposlen
+* odabrati proizvodnju jednog od proizvoda u trajanju od 1 do 22 sata ili 5 do 100 akcijskih bodova
+
+Lik koristi bonus za vrijeme proizvodnje ako ima:
+* vještinu "Vilinski prsti" (smanjenje broja Akcijskih bodova za sve tkalačke proizvode).
+* bodove inteligencije (0 do 20% smanjenja radnog vremena).
+* vrlinu sklonosti "davanja sebe" (smanjenje s 0, 1,5% i 9,5% radnog vremena).
