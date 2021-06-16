@@ -1,14 +1,74 @@
+[Source](https://wiki.renaissancekingdoms.com/fr/Tisserand)
 # Sadržaj
 [Uvod](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#uvod)  
 [Stablo vještina](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#stablo-vje%C5%A1tina)  
 [Proizvodi](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#proizvodi)  
->
->
->
->
->
->
->
+> [Osnovni proizvodi](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#osnovni-proizvodi)  
+>> [Cipele](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#cipele)  
+>> [Hlače](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#hla%C4%8De)  
+>> [Muške košulje](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#mu%C5%A1ke-ko%C5%A1ulje)  
+>> [Prostirke od pletene slame](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#mu%C5%A1ke-ko%C5%A1ulje)  
+>> [Šeširi]  
+>> [Ženske bluze]  
+
+> Apprentice Level  
+>> Beige dyes  
+>> Black dyes  
+>> Blue dyes  
+>> Brown dyes  
+>> Cyan dyes  
+>> Gray dyes  
+>> Green dyes  
+>> Haljine  
+>> Mala jedra  
+>> Marame
+>> Mauve dyes  
+>> Measures of beige dye  
+>> Measures of cyan dye  
+>> Measures of grey dye  
+>> Mjerice crvene boje  
+>> Mjerice ljubičaste boje  
+>> Mjerice smeđe boje  
+>> Mjerice zelene boje  
+>> Muške čarape  
+>> Naramenice  
+>> Ogrtaču  
+>> Plašteva  
+>> Posteljina  
+>> Prsluci  
+>> Red dyes  
+>> Remena sa špagom  
+>> Remeni  
+>> Rustic carpets  
+>> Slikarska platna  
+>> White dyes  
+>> Yellow dyes  
+>> Čizme  
+>> Ženske čarape  
+
+> Companion Level  
+>> Classic carpets  
+>> Korzeti  
+>> Opanaka  
+>> Pletene kape  
+>> Pregače  
+>> Suknji  
+>> Tunike  
+>> Velika jedra  
+>> Velovi  
+>> Wall tapestries  
+> Expert Level  
+>> Big high-quality beds  
+>> Designer's carpets  
+>> Embroidered armchairs  
+>> Large master chests  
+>> Prostirke od medvjeđeg krzna  
+>> Sofas with cushions  
+>> Štita  
+
+> Master Level  
+>> High-class carpets  
+>> Tapiserije  
 
 ## Uvod
 Krojačka radionica jedan je od dostupnih izbora kada lik dosegne level 25.
@@ -161,3 +221,70 @@ Tablični prikaz stabla na hrvatskom
 </table>
 
 ## Proizvodi 
+## Osnovni proizvodi
+### Cipele
+### Hlače
+### Muške košulje
+### Prostirke od pletene slame
+### Šeširi
+### Ženske bluze
+
+## Apprentice Level
+### Beige dyes
+### Black dyes
+### Blue dyes
+### Brown dyes
+### Cyan dyes
+### Gray dyes
+### Green dyes
+### Haljine
+### Mala jedra
+### Marame
+### Mauve dyes
+### Measures of beige dye
+### Measures of cyan dye
+### Measures of grey dye
+### Mjerice crvene boje
+### Mjerice ljubičaste boje
+### Mjerice smeđe boje
+### Mjerice zelene boje
+### Muške čarape
+### Naramenice
+### Ogrtaču
+### Plašteva
+### Posteljina
+### Prsluci
+### Red dyes
+### Remena sa špagom
+### Remeni
+### Rustic carpets
+### Slikarska platna
+### White dyes
+### Yellow dyes
+### Čizme
+### Ženske čarape
+
+## Companion Level
+### Classic carpets
+### Korzeti
+### Opanaka
+### Pletene kape
+### Pregače
+### Suknji
+### Tunike
+### Velika jedra
+### Velovi
+### Wall tapestries
+
+## Expert Level
+### Big high-quality beds
+### Designer's carpets
+### Embroidered armchairs
+### Large master chests
+### Prostirke od medvjeđeg krzna
+### Sofas with cushions
+### Štita
+
+## Master Level
+### High-class carpets
+### Tapiserije
