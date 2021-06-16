@@ -19,7 +19,7 @@ Da bi se radilo u radionici, treba:
 * odabrati proizvodnju jednog od proizvoda u trajanju od 1 do 22 sata ili 5 do 100 akcijskih bodova
 
 Bonusi koji utječu na vrijeme proizvodnje:
-* vještina "Vilinski prsti", _Nimble Fingers_ (smanjenje broja Akcijskih bodova za sve tkalačke proizvode).
+* vještina "spretni prsti", _Nimble Fingers_ (smanjenje broja Akcijskih bodova za sve tkalačke proizvode).
 * bodovi inteligencije (0% do 20% smanjenja radnog vremena, pri čemu 0 bodova inteligencije daje bonus od 0%, a 255 bodova inteligencije daje bonus od 20%).
 * vrlinu sklonosti "davanja sebe" (smanjenje od 0% (_inactive bonus_), 1,5% (_minor bonus active_) i 9,5% (_major bonus active_) radnog vremena).
 
