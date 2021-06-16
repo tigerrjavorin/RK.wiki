@@ -8,67 +8,68 @@
 >> [Hlače](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#hla%C4%8De)  
 >> [Muške košulje](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#mu%C5%A1ke-ko%C5%A1ulje)  
 >> [Prostirke od pletene slame](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D/_edit#mu%C5%A1ke-ko%C5%A1ulje)  
->> [Šeširi]  
->> [Ženske bluze]  
+>> [Šeširi](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#%C5%A0e%C5%A1iri)   
+>> [Ženske bluze](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#%C5%BDenske-bluze)  
 
-> Apprentice Level  
->> Beige dyes  
->> Black dyes  
->> Blue dyes  
->> Brown dyes  
->> Cyan dyes  
->> Gray dyes  
->> Green dyes  
->> Haljine  
->> Mala jedra  
->> Marame
->> Mauve dyes  
->> Measures of beige dye  
->> Measures of cyan dye  
->> Measures of grey dye  
->> Mjerice crvene boje  
->> Mjerice ljubičaste boje  
->> Mjerice smeđe boje  
->> Mjerice zelene boje  
->> Muške čarape  
->> Naramenice  
->> Ogrtaču  
->> Plašteva  
->> Posteljina  
->> Prsluci  
->> Red dyes  
->> Remena sa špagom  
->> Remeni  
->> Rustic carpets  
->> Slikarska platna  
->> White dyes  
->> Yellow dyes  
->> Čizme  
->> Ženske čarape  
+> [Apprentice Level](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#apprentice-level)  
+>> [Beige dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#beige-dyes)  
+>> [Black dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#black-dyes)  
+>> [Blue dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#blue-dyes)  
+>> [Brown dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#brown-dyes)  
+>> [Cyan dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#cyan-dyes)  
+>> [Gray dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#gray-dyes)  
+>> [Green dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#green-dyes)  
+>> [Haljine](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#haljine)  
+>> [Mala jedra](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mala-jedra)  
+>> [Marame](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#marame)
+>> [Mauve dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mauve-dyes)  
+>> [Measures of beige dye](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#measures-of-beige-dye)  
+>> [Measures of cyan dye](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#measures-of-cyan-dye)  
+>> [Measures of grey dye](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#measures-of-grey-dye)  
+>> [Mjerice crvene boje](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mjerice-crvene-boje)  
+>> [Mjerice ljubičaste boje](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mjerice-ljubi%C4%8Daste-boje)  
+>> [Mjerice smeđe boje](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mjerice-sme%C4%91e-boje)  
+>> [Mjerice zelene boje](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mjerice-zelene-boje)  
+>> [Muške čarape](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#mu%C5%A1ke-%C4%8Darape)  
+>> [Naramenice](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#naramenice)  
+>> [Ogrtaču](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#ogrta%C4%8Du)  
+>> [Plašteva](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#pla%C5%A1teva)  
+>> [Posteljina](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#posteljina)  
+>> [Prsluci](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#prsluci)  
+>> [Red dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#red-dyes)  
+>> [Remena sa špagom](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#remena-sa-%C5%A1pagom)  
+>> [Remeni](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#remeni)  
+>> [Rustic carpets](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#rustic-carpets)  
+>> [Slikarska platna](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#slikarska-platna)  
+>> [White dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#white-dyes)  
+>> [Yellow dyes](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#yellow-dyes)  
+>> [Čizme](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#%C4%8Cizme)  
+>> [Ženske čarape](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#%C5%BDenske-%C4%8Darape)  
 
-> Companion Level  
->> Classic carpets  
->> Korzeti  
->> Opanaka  
->> Pletene kape  
->> Pregače  
->> Suknji  
->> Tunike  
->> Velika jedra  
->> Velovi  
->> Wall tapestries  
-> Expert Level  
->> Big high-quality beds  
->> Designer's carpets  
->> Embroidered armchairs  
->> Large master chests  
->> Prostirke od medvjeđeg krzna  
->> Sofas with cushions  
->> Štita  
+> [Companion Level](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#companion-level)  
+>> [Classic carpets](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#classic-carpets)  
+>> [Korzeti](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#korzeti)  
+>> [Opanaka](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#opanaka)  
+>> [Pletene kape](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#pletene-kape)  
+>> [Pregače](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#prega%C4%8De)  
+>> [Suknji](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#suknji)  
+>> [Tunike](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#tunike)  
+>> [Velika jedra](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#velika-jedra)  
+>> [Velovi](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#velovi)  
+>> [Wall tapestries](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#wall-tapestries)
+  
+> [Expert Level](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#expert-level)  
+>> [Big high-quality beds](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#big-high-quality-beds)  
+>> [Designer's carpets](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#designers-carpets)  
+>> [Embroidered armchairs](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#embroidered-armchairs)  
+>> [Large master chests](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#large-master-chests)  
+>> [Prostirke od medvjeđeg krzna](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#prostirke-od-medvje%C4%91eg-krzna)  
+>> [Sofas with cushions](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#sofas-with-cushions)  
+>> [Štita](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#%C5%A0tita)  
 
-> Master Level  
->> High-class carpets  
->> Tapiserije  
+> [Master Level](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#master-level)  
+>> [High-class carpets](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#high-class-carpets)  
+>> [Tapiserije](https://github.com/tigerrjavorin/RK/wiki/Kroja%C4%8D#tapiserije)  
 
 ## Uvod
 Krojačka radionica jedan je od dostupnih izbora kada lik dosegne level 25.
